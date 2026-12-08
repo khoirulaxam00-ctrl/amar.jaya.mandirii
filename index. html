@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AMAR JAYA MANDIRI - Bengkel Las Besi & Stainless Serang</title>
+<style>
+body{margin:0;font-family:Arial;background:#f7f5f0;color:#222;line-height:1.6}
+.header{background:#111;color:#fff;padding:15px;text-align:center}
+.header b{color:#d6ad60;font-size:22px}
+.hero{background:#111;color:#fff;padding:40px 20px;text-align:center}
+.hero h1{font-size:38px;margin:10px 0;line-height:1.1}
+.hero h1 span{color:#d6ad60}
+.badge{background:#d6ad60;color:#111;padding:6px 12px;border-radius:20px;font-weight:bold;font-size:12px}
+.btn{display:inline-block;padding:13px 20px;border-radius:8px;font-weight:bold;margin:6px;text-decoration:none}
+.wa{background:#25D366;color:#fff}
+.gold{background:#d6ad60;color:#111}
+.wrap{padding:25px 15px;max-width:900px;margin:auto}
+h2{text-align:center}
+h2 span{color:#b48a43}
+.box{background:#fff;padding:20px;border-radius:12px;margin-bottom:15px}
+.box img{width:100%;border-radius:10px}
+.tengah{text-align:center}
+.harga{font-size:22px;font-weight:bold;color:#b48a43}
+.footer{background:#111;color:#ccc;text-align:center;padding:20px}
+.wa-float{position:fixed;bottom:20px;right:20px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;font-weight:bold;text-decoration:none}
+</style>
+</head>
+<body>
+
+<div class="header"><b>AMAR JAYA MANDIRI</b><br>BENGKEL LAS BESI & STAINLESS - SERANG</div>
+
+<div class="hero">
+<span class="badge">⭐ 100% HASIL KARYA SENDIRI • GARANSI 1 TAHUN • SURVEY GRATIS</span>
+<h1>AMAR JAYA<br><span>MANDIRI</span></h1>
+<p><b>Bengkel Las Spesialis Besi & Stainless.</b><br>Pagar - Kanopi - Railing - Teralis - Tangga Putar - Balkon</p>
+<a class="btn wa" href="https://wa.me/62895410995212?text=Halo%20Amar%20Jaya%20Mandiri%2C%20saya%20mau%20konsultasi">💬 CHAT WHATSAPP SEKARANG</a>
+<a class="btn gold" href="#galeri">📸 LIHAT KARYA ASLI KAMI</a>
+<p>📍 Jl. Kibeji Terumbu, Kp. Jiput, Kasemen, Kota Serang, Banten<br>WA 0895410995212</p>
+</div>
+
+<div class="wrap">
+<h2>Profil <span>Amar Jaya Mandiri</span></h2>
+<div class="box">
+<p><b>AMAR JAYA MANDIRI</b> adalah bengkel las di Kota Serang, Banten. Spesialis besi & stainless kualitas tinggi.</p>
+<p><b>Alamat:</b> Jl. Kibeji Terumbu, Kp. Jiput, Kasemen, Serang<br><b>WA:</b> 0895410995212 | <b>IG:</b> @amarjayamandiri<br><b>Jam:</b> Setiap Hari 08.00 - 21.00 WIB</p>
+<a class="btn wa" href="https://wa.me/62895410995212?text=Halo%2C%20saya%20mau%20tanya">💬 TANYA VIA WA</a>
+</div>
+
+<h2 id="galeri">Galeri <span>100% Karya Asli Amar Jaya Mandiri</span></h2>
+<p class="tengah">Semua foto di bawah ini adalah hasil kerja kami sendiri, bukan foto contoh.</p>
+
+<div class="box"><img src="./foto28.jpg"><p><b>28. Pagar + Balkon Putih Emas Rumah 2 Lantai - Mewah - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Balkon%20Putih%20Emas%20foto%2028">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto29.jpg"><p><b>29. Pagar Putih Emas Ornamen - Di Bengkel, Siap Pasang - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Putih%20Emas%20foto%2029">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto30.jpg"><p><b>30. Pagar Putih Kuning Wajik - Minimalis Elegan - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Putih%20Kuning%20foto%2030">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto31.jpg"><p><b>31. Pintu Laser Cutting Abu Hitam Motif Bunga - Premium - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pintu%20Laser%20Cutting%20foto%2031">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto32.jpg"><p><b>32. Pagar Hitam Emas Klasik - Gagah - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Hitam%20Emas%20foto%2032">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto33.jpg"><p><b>33. Pagar Hitam Emas Wajik - Modern - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Hitam%20Wajik%20foto%2033">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto34.jpg"><p><b>34. Railing Tangga Stainless Emas - Rumah 2 Lantai - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Railing%20Tangga%20Stainless%20Emas%20foto%2034">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto35.jpg"><p><b>35. Railing Balkon Stainless Emas - Villa Putih - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Railing%20Balkon%20Stainless%20foto%2035">💬 Pesan Model Ini</a></div>
+<div class="box"><img src="./foto36.jpg"><p><b>36. Railing Balkon Hitam Emas - Rumah Modern - Karya Asli</b></p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Railing%20Balkon%20Hitam%20Emas%20foto%2036">💬 Pesan Model Ini</a></div>
+
+<h2>Keunggulan <span>Kami</span></h2>
+<div class="box"><p>✔ Tenaga Ahli 8+ Tahun<br>✔ Presisi & Rapih<br>✔ Material Asli, Garansi 1 Tahun<br>✔ Cepat: Pagar 3-5 Hari, Kanopi 2-4 Hari<br>✔ Harga Transparan<br>✔ Bisa Custom 100%<br>✔ Survey GRATIS se-Serang<br>✔ DP 30% aja, Lunas Setelah Puas</p></div>
+
+<h2 id="harga">Daftar <span>Harga Jujur</span></h2>
+<div class="box"><h3>Pagar Besi Minimalis</h3><p class="harga">Rp 450rb / meter</p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Besi">💬 Pesan →</a></div>
+<div class="box"><h3>⭐ Kanopi Spandek - LARIS</h3><p class="harga">Rp 350rb / meter</p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Kanopi">💬 Pesan →</a></div>
+<div class="box"><h3>Railing Stainless + Kaca / Emas</h3><p class="harga">Rp 850rb / meter</p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Railing">💬 Pesan →</a></div>
+<div class="box"><h3>Pagar Stainless</h3><p class="harga">Rp 750rb / meter</p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Pagar%20Stainless">💬 Pesan →</a></div>
+<div class="box"><h3>🌀 Tangga Putar - BARU</h3><p class="harga">Mulai Rp 5jt</p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Tangga%20Putar">💬 Pesan →</a></div>
+<div class="box"><h3>⭐ Railing Balkon Stainless Emas - BARU</h3><p class="harga">Rp 750rb / meter</p><a class="btn wa" href="https://wa.me/62895410995212?text=Saya%20mau%20pesan%20Railing%20Balkon%20Emas">💬 Pesan →</a></div>
+
+<h2>Hubungi <span>Kami</span></h2>
+<div class="box tengah">
+<p><b>AMAR JAYA MANDIRI</b><br>Jl. Kibeji Terumbu, Kp. Jiput, Kasemen, Kota Serang, Banten<br>WA 0895410995212 | IG @amarjayamandiri</p>
+<a class="btn wa" href="https://wa.me/62895410995212?text=Halo%20Amar%20Jaya%20Mandiri">💬 CHAT WHATSAPP SEKARANG</a>
+</div>
+</div>
+
+<div class="footer"><b>AMAR JAYA MANDIRI</b><br>Kualitas • Kerapian • Kepercayaan<br>© 2026 Amar Jaya Mandiri - 100% Karya Asli</div>
+<a class="wa-float" href="https://wa.me/62895410995212?text=Halo%20Amar%20Jaya%20Mandiri">💬 Chat WA</a>
+</body>
+</html>
